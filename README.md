@@ -21,8 +21,6 @@
 
 ✨ **Image Caption Studio** is a Generative AI web application built with Python, Streamlit, and the Qwen2.5-VL-7B-Instruct vision-language model to turn any picture into meaningful text. Upload an image, choose **Short**, **Technical**, or **Human-friendly** captions (or all three at once), and set your preferred word length for each style. The model runs on a serverless GPU on Modal, where a multi-pass correction pipeline checks and refines every caption toward the requested length. With a clean two-column interface that works in light and dark themes on both laptop and phone, Image Caption Studio makes AI captioning simple and fast.
 
-🌐 **Live Website:** [image-caption-studio.streamlit.app](https://image-caption-studio.streamlit.app/)
-
 ---
 
 ## 🎥 Demo Video
