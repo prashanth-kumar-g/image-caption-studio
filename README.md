@@ -31,14 +31,12 @@
 
 ## 🛠 Tech Stack
 
-- **Language:** Python
-- **UI Framework:** Streamlit, with custom HTML, CSS, and JavaScript
-- **Backend API:** FastAPI
+- **Frontend:** Python (Streamlit) with custom HTML, CSS & JavaScript
+- **Backend:** FastAPI with RESTful API endpoints
 - **AI Model:** Qwen2.5-VL-7B-Instruct (4-bit NF4 quantization)
-- **ML Libraries:** PyTorch, Hugging Face Transformers, bitsandbytes
-- **Image Processing:** Pillow
+- **Libraries:** PyTorch, Hugging Face Transformers, bitsandbytes & Pillow
 - **GPU Platform:** Modal (serverless NVIDIA A10G)
-- **CI/CD:** GitHub Actions
+- **CI/CD:** GitHub Actions (automated backend deployment)
 - **Hosting:** Streamlit Community Cloud (frontend), Modal (backend)
 
 ---
