@@ -72,12 +72,8 @@ Below are complete interface screenshots from the Image Caption Studio website, 
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/621bce0c-3100-41aa-ad45-1c759d430449" width="400"/></td>
-    <td><img src="https://github.com/user-attachments/assets/3c2d4e66-8246-4c75-b7c0-5e8e29f1ab9a" width="400"/></td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/1b01f45c-512a-49b6-9040-1a434ae48aab" width="400"/></td>
-    <td><img src="https://github.com/user-attachments/assets/4500481b-b330-4b77-a81c-a36f877d9f7b" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/67f41ca3-2eb1-4c2b-b90b-3257b4dfce46" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/ebb0db44-0cad-4c34-894d-17db2b8cd03f" width="400"/></td>
   </tr>
 </table>
 
