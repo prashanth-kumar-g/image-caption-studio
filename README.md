@@ -74,10 +74,12 @@ Below are complete interface screenshots from the Image Caption Studio website, 
 
 <table>
   <tr>
-    <td><img src="PASTE_LIGHT_THEME_SCREENSHOT_URL" alt="Image Caption Studio in light theme" width="800"/></td>
+    <td><img src="https://github.com/user-attachments/assets/621bce0c-3100-41aa-ad45-1c759d430449" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/3c2d4e66-8246-4c75-b7c0-5e8e29f1ab9a" width="400"/></td>
   </tr>
   <tr>
-    <td><img src="PASTE_DARK_THEME_SCREENSHOT_URL" alt="Image Caption Studio in dark theme" width="800"/></td>
+    <td><img src="https://github.com/user-attachments/assets/1b01f45c-512a-49b6-9040-1a434ae48aab" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/4500481b-b330-4b77-a81c-a36f877d9f7b" width="400"/></td>
   </tr>
 </table>
 
