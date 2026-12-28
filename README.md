@@ -174,7 +174,7 @@ You may use and modify this code for personal or educational purposes. See `LICE
 
 ## ©️ Copyright
 
-© 2026 Prashanth Kumar G. All rights reserved.  
+© 2025 Prashanth Kumar G. All rights reserved.  
 Unauthorized commercial use or redistribution is prohibited without prior written consent.
 
 ---
