@@ -119,7 +119,7 @@ The quickest way to try the project is the [live website](https://image-caption-
    https://image-caption-studio.streamlit.app/
 
 6. **Try It with Test Images**  
-   View or download sample images from the [Hugging Face dataset](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio), which contains the 108 test images used to evaluate this project.
+   View or download sample images from the [Hugging Face dataset](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio), which contains the 108 test images used for testing and evaluating this Image Caption Studio project.
    - 📂 [All Test Images](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio/tree/main/test_images)
    - 🌿 [Nature Images](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio/tree/main/test_images/nature)
    - 🖼️ [Normal Images](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio/tree/main/test_images/normal)
