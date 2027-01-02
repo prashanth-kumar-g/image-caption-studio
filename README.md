@@ -118,6 +118,13 @@ The quickest way to try the project is the [live website](https://image-caption-
 5. **Or Visit the Live Website**  
    https://image-caption-studio.streamlit.app/
 
+6. **Try It with Test Images**  
+   View or download sample images from the [Hugging Face dataset](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio), which contains the 108 test images used to evaluate this project.
+   - 📂 [All Test Images](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio/tree/main/test_images)
+   - 🌿 [Nature Images](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio/tree/main/test_images/nature)
+   - 🖼️ [Normal Images](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio/tree/main/test_images/normal)
+   - 🐾 [Wildlife Images](https://huggingface.co/datasets/prashanth-kumar-g/image-caption-studio/tree/main/test_images/wildlife)
+
 > 💡 The live website needs no installation. The first request after a period of inactivity may take 30 to 90 seconds while the GPU server starts, and later requests are much faster.
 
 ---
