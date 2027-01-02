@@ -72,12 +72,16 @@ Below are complete interface screenshots from the Image Caption Studio website, 
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/9a0b3b40-4f04-4469-9c87-2cc105892e9c" width="400"/></td>
-    <td><img src="https://github.com/user-attachments/assets/084d09df-8166-4791-9dd1-fdd6fab312be" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/9a0b3b40-4f04-4469-9c87-2cc105892e9c" width="800"/></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/e60f53fa-df3d-48a3-963d-9c740c41ff50" width="400"/></td>
-    <td><img src="https://github.com/user-attachments/assets/25acd667-97ec-4047-af2a-b04e2ee2fa3c" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/e60f53fa-df3d-48a3-963d-9c740c41ff50" width="800"/></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/084d09df-8166-4791-9dd1-fdd6fab312be" width="800"/></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/25acd667-97ec-4047-af2a-b04e2ee2fa3c" width="800"/></td>
   </tr>
 </table>
 
